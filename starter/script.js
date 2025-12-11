@@ -269,18 +269,8 @@ btnLogin.addEventListener('click', function (e) {
     inputLoginUsername.value = inputLoginPin.value = '';
     inputLoginPin.blur();
 
-    // // Start timer
-    // if (timer) {
-    //   clearInterval(timer);
-    // }
-    // timer = startLogOutTimer();
-
     // Update UI
     updateUI(currentAccount);
-
-    // // Reset timer when there's user action
-    // clearInterval(timer);
-    // startLogOutTimer();
   }
 });
 
